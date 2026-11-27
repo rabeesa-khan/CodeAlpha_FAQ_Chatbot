@@ -1,0 +1,111 @@
+
+[
+  {
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial Intelligence (AI) is a field of computer science that enables machines to perform tasks that normally require human intelligence, such as learning, reasoning, problem-solving, and understanding language."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine Learning (ML) is a branch of Artificial Intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its simple syntax, readability, and versatility. It is widely used in AI, web development, automation, and data science."
+  },
+  {
+    "question": "What is natural language processing?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that enables computers to understand, interpret, process, and generate human language."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to learn complex patterns from large amounts of data."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application that interacts with users through text or voice and provides automated responses to their questions."
+  },
+  {
+    "question": "What is data science?",
+    "answer": "Data Science is the field of extracting useful insights and knowledge from data using programming, statistics, analytical techniques, and visualization."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate and exchange information."
+  },
+  {
+    "question": "What is computer vision?",
+    "answer": "Computer Vision is a field of AI that enables computers to interpret and understand visual information such as images and videos."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a computational model inspired by the human brain that learns patterns from data through interconnected nodes organized into layers."
+  },
+  {
+    "question": "Where is artificial intelligence used?",
+    "answer": "Artificial Intelligence is used in healthcare, education, banking, transportation, customer service, agriculture, cybersecurity, and software development."
+  },
+  {
+    "question": "How can AI help people?",
+    "answer": "AI can help people analyze information, automate repetitive tasks, make predictions, improve decision-making, and solve problems in different fields."
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised Learning is a type of Machine Learning in which a model learns from labeled data containing examples of inputs and their correct outputs."
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised Learning is a type of Machine Learning in which a model discovers patterns, groups, or relationships in data without labeled outputs."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement Learning is a type of Machine Learning in which an agent learns to make decisions by interacting with an environment and receiving rewards or penalties."
+  },
+  {
+    "question": "What is generative AI?",
+    "answer": "Generative AI is a type of artificial intelligence that can create new content such as text, images, audio, video, and code based on patterns learned from data."
+  },
+  {
+    "question": "What is a large language model?",
+    "answer": "A Large Language Model (LLM) is an AI model trained on large amounts of text to understand and generate human-like language, answer questions, summarize information, and assist with tasks."
+  },
+  {
+    "question": "What is an algorithm?",
+    "answer": "An algorithm is a step-by-step set of instructions designed to solve a problem or perform a particular task."
+  },
+  {
+    "question": "What is automation?",
+    "answer": "Automation is the use of technology to perform tasks with minimal human intervention. It can improve efficiency, reduce repetitive work, and save time."
+  },
+  {
+    "question": "What is a dataset?",
+    "answer": "A dataset is a collection of related data organized in a structured or unstructured form that can be used for analysis, research, or training machine learning models."
+  },
+  {
+    "question": "What is training data?",
+    "answer": "Training data is the information used to teach a machine learning model to identify patterns and learn how to perform a particular task."
+  },
+  {
+    "question": "What is an AI model?",
+    "answer": "An AI model is a system trained using data to recognize patterns, make predictions, generate content, or perform specific intelligent tasks."
+  },
+  {
+    "question": "What is prompt engineering?",
+    "answer": "Prompt Engineering is the process of designing and improving instructions given to AI models to obtain more accurate, relevant, and useful responses."
+  },
+  {
+    "question": "What are the limitations of AI?",
+    "answer": "AI can make mistakes, produce inaccurate information, reflect biases in training data, lack real-world understanding, and require significant data or computing resources."
+  },
+  {
+    "question": "What is AI hallucination?",
+    "answer": "An AI hallucination occurs when an AI system generates information that sounds convincing but is inaccurate, misleading, or unsupported by reliable evidence."
+  },
+  {
+    "question": "What is the difference between AI and machine learning?",
+    "answer": "Artificial Intelligence is the broader field of creating systems that perform intelligent tasks. Machine Learning is a subset of AI that enables systems to learn patterns from data."
+  },
+  {
+    "question": "What is the difference between a chatbot and an AI assistant?",
+    "answer": "A chatbot primarily interacts with users through conversations and responds to questions. An AI assistant may also perform tasks, analyze information, use tools, and help users complete workflows."
+  }
+]
