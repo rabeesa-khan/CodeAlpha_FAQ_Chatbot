@@ -44,7 +44,7 @@ CodeAlpha_FAQ_Chatbot/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/rabeesa-khan/CodeAlpha_FAQ_Chatbot.git
 ```
 
 Navigate into the project directory:
