@@ -1,23 +1,24 @@
 # FAQ Knowledge Assistant
 
-An NLP-powered FAQ chatbot built with Python and Streamlit as part of the CodeAlpha AI Internship.
+An NLP-based FAQ chatbot that answers questions about Artificial Intelligence, Machine Learning, Natural Language Processing, Python, and related technology topics.
 
-## Project Overview
+## Overview
 
-FAQ Knowledge Assistant answers user questions from a predefined FAQ knowledge base. It uses Natural Language Processing (NLP) preprocessing and TF-IDF vectorization with cosine similarity to identify the most relevant FAQ and return its answer.
+FAQ Knowledge Assistant is a retrieval-based chatbot that matches user questions with relevant answers from a curated FAQ knowledge base.
+
+Instead of generating new answers using a large language model, it uses Natural Language Processing techniques to identify the most relevant FAQ.
 
 ## Features
 
-- FAQ-based question answering
+- 27 curated FAQ entries
 - Text preprocessing and normalization
 - TF-IDF vectorization
-- Cosine similarity matching
-- Interactive Streamlit chat interface
-- Clickable sample questions
-- Chat history
-- Clear conversation option
-- Relevance threshold for unknown questions
-- 27 FAQ entries covering AI and technology topics
+- Cosine similarity for question matching
+- Similarity threshold for answer selection
+- Fallback response for unrelated questions
+- Interactive Streamlit interface
+- Conversation history and clear-chat option
+- Suggested questions for quick interaction
 
 ## Technologies Used
 
@@ -28,18 +29,29 @@ FAQ Knowledge Assistant answers user questions from a predefined FAQ knowledge b
 - TF-IDF
 - Cosine Similarity
 
+## How It Works
+
+1. The user enters a question.
+2. The question is preprocessed and normalized.
+3. TF-IDF converts the text into numerical vectors.
+4. Cosine similarity compares the user's question with FAQ questions.
+5. The chatbot returns the answer with the best relevant match.
+6. If the similarity score is below the configured threshold, the chatbot returns a fallback response.
+
 ## Project Structure
 
 ```text
 CodeAlpha_FAQ_Chatbot/
+│
 ├── app.py
 ├── main.py
+├── data/
+│   └── faqs.json
 ├── requirements.txt
-└── data/
-    └── faqs.json
+└── README.md
 ```
 
-## Installation
+## Installation and Setup
 
 Clone the repository:
 
@@ -47,73 +59,39 @@ Clone the repository:
 git clone https://github.com/rabeesa-khan/CodeAlpha_FAQ_Chatbot.git
 ```
 
-Navigate into the project directory:
+Move into the project directory:
 
 ```bash
 cd CodeAlpha_FAQ_Chatbot
 ```
 
-Create a virtual environment:
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment on Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-Install the dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the Application
-
-Launch the Streamlit app:
+Run the application:
 
 ```bash
-python -m streamlit run app.py
+streamlit run app.py
 ```
 
 The application will open in your browser.
 
-## How It Works
-
-1. The user submits a question.
-2. The question is cleaned and preprocessed.
-3. Text is transformed into TF-IDF vectors.
-4. Cosine similarity compares the submitted question with FAQ questions.
-5. The most relevant FAQ answer is returned if the similarity score meets the configured threshold.
-6. Otherwise, the chatbot returns a fallback response.
-
-## Knowledge Base
-
-The chatbot currently includes questions related to:
-
-- Artificial Intelligence
-- Machine Learning
-- Natural Language Processing
-- Python
-- Deep Learning
-- Generative AI
-- Large Language Models
-- APIs
-- Data Science
-- Computer Vision
-- Automation
-
 ## Limitations
 
-This chatbot uses a predefined FAQ dataset and similarity-based retrieval. It does not generate new answers like a generative AI model. Its accuracy depends on FAQ coverage, preprocessing and similarity matching.
+- The chatbot answers questions covered by its FAQ knowledge base.
+- It does not generate completely new answers like a generative AI model.
+- Answer quality depends on the FAQ data and similarity matching.
+- Questions outside the knowledge base may receive a fallback response.
 
-## Internship
+## Author
 
-Developed as a project for the CodeAlpha AI Internship.
+Rabeesa Khan
 
----
+GitHub: https://github.com/rabeesa-khan
 
-**Developer:** Rabeesa Khan
+## Project
+
+Developed as an NLP FAQ chatbot project using Python and Streamlit.
