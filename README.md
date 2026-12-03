@@ -1,6 +1,13 @@
+
 # FAQ Knowledge Assistant
 
 An NLP-based FAQ chatbot that answers questions about Artificial Intelligence, Machine Learning, Natural Language Processing, Python, and related technology topics.
+
+## Live Demo
+
+Try the chatbot here:
+
+[FAQ Knowledge Assistant](https://faq-knowledge-assistant.streamlit.app/)
 
 ## Overview
 
@@ -53,25 +60,25 @@ CodeAlpha_FAQ_Chatbot/
 
 ## Installation and Setup
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/rabeesa-khan/CodeAlpha_FAQ_Chatbot.git
 ```
 
-Move into the project directory:
+### 2. Navigate to the project directory
 
 ```bash
 cd CodeAlpha_FAQ_Chatbot
 ```
 
-Install the required dependencies:
+### 3. Install the required dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+### 4. Run the application
 
 ```bash
 streamlit run app.py
@@ -88,9 +95,9 @@ The application will open in your browser.
 
 ## Author
 
-Rabeesa Khan
+**Rabeesa Khan**
 
-GitHub: https://github.com/rabeesa-khan
+GitHub: [rabeesa-khan](https://github.com/rabeesa-khan)
 
 ## Project
 
